@@ -1,5 +1,9 @@
 ### CHANGE LOG:
 
+**1.2.5 October 20, 2025:**
+- Improve scrutinizer config to use Composer 2.
+- Update Readme.
+
 **1.2.4 January 29, 2023:**
 - Upgrade copyright year.
 

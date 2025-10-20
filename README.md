@@ -10,7 +10,7 @@ Yii2 Field widgets
 [![Build Status](https://scrutinizer-ci.com/g/itstructure/yii2-field-widgets/badges/build.png?b=master)](https://scrutinizer-ci.com/g/itstructure/yii2-field-widgets/build-status/master)
 [![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/itstructure/yii2-field-widgets/badges/quality-score.png?b=master)](https://scrutinizer-ci.com/g/itstructure/yii2-field-widgets/?branch=master)
 
-This is form field's widgets for the yii2 framework with the next field types:
+This is form field's widgets for the Yii2 v2.0.x framework with the next field types:
 
 - text
 - textarea
@@ -32,13 +32,13 @@ This is form field's widgets for the yii2 framework with the next field types:
 
 Via composer:
 
-`composer require "itstructure/yii2-field-widgets": "~1.2.4"`
+`composer require "itstructure/yii2-field-widgets": "~1.2.5"`
 
 or in section **require** of composer.json file set the following:
 
 ```json
 "require": {
-    "itstructure/yii2-field-widgets": "~1.2.4"
+    "itstructure/yii2-field-widgets": "~1.2.5"
 }
 ```
 
@@ -138,6 +138,6 @@ ActiveForm::end();
 
 ## License
 
-Copyright © 2018-2023 Andrey Girnik girnikandrey@gmail.com.
+Copyright © 2018-2025 Andrey Girnik girnikandrey@gmail.com.
 
 Licensed under the [MIT license](http://opensource.org/licenses/MIT). See LICENSE.txt for details.
