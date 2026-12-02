@@ -10,6 +10,8 @@ Yii2 Field widgets
 [![Build Status](https://scrutinizer-ci.com/g/itstructure/yii2-field-widgets/badges/build.png?b=master)](https://scrutinizer-ci.com/g/itstructure/yii2-field-widgets/build-status/master)
 [![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/itstructure/yii2-field-widgets/badges/quality-score.png?b=master)](https://scrutinizer-ci.com/g/itstructure/yii2-field-widgets/?branch=master)
 
+**Status:** the package is stable and is in maintenance mode: it is kept compatible with new PHP versions, only bug fixes are made.
+
 This is form field's widgets for the Yii2 v2.0.x framework with the next field types:
 
 - text
@@ -32,7 +34,7 @@ This is form field's widgets for the Yii2 v2.0.x framework with the next field t
 
 Via composer:
 
-`composer require "itstructure/yii2-field-widgets": "~1.2.5"`
+`composer require itstructure/yii2-field-widgets "~1.2.6"`
 
 or in section **require** of composer.json file set the following:
 
@@ -138,6 +140,6 @@ ActiveForm::end();
 
 ## License
 
-Copyright © 2018-2025 Andrey Girnik girnikandrey@gmail.com.
+Copyright © 2018-2026 Andrey Girnik girnikandrey@gmail.com.
 
 Licensed under the [MIT license](http://opensource.org/licenses/MIT). See LICENSE.txt for details.
